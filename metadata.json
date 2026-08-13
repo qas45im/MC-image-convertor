@@ -1,0 +1,6 @@
+{
+  "name": "BlockCraft Vision",
+  "description": "Analyze photos to create Minecraft pixel art and structures with layer-by-layer blueprints, survival support guides, and AI block substitution chat.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
